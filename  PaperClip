@@ -1,0 +1,5 @@
+ # Run as Administrator
+reg add "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\AppModelUnlock" /t REG_DWORD /d 1 /v AllowDevelopmentWithoutDevLicense /f
+
+npx paperclipai onboard --yes
+
